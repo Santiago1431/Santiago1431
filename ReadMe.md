@@ -6,8 +6,10 @@
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Pft_Santiago) 
 
 # 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white)  ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat-square&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=java&logoColor=white) 
-![Kotlin](https://img.shields.io/badge/Kotlin-A020F0?style=flat-square&logo=Kotlin&logoColor=black) ![Android Studio](https://img.shields.io/badge/Androd%20Studio-white?style=flat-square&logo=android)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=java&logoColor=white)  ![Spring](https://img.shields.io/badge/-black?logo=spring) ![C](https://img.shields.io/badge/-%2300599C.svg?style=flat-square&logo=c&logoColor=white) 
+ ![C#](https://img.shields.io/badge/C%23-purple) ![Unity](https://img.shields.io/badge/Unity-purple?logo=unity) ![Docker](https://img.shields.io/badge/-white?logo=docker) ![mysql](https://img.shields.io/badge/-white?logo=mysql&logoSize=auto) 
+ ![elastic](https://img.shields.io/badge/Elastic-white?style=flat&logo=elastic&logoColor=green&logoSize=auto)
+
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=Santiago1431&theme=merko&hide_border=false&include_all_commits=false&count_private=false)<br/>
